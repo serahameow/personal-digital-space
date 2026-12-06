@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- 占位 favicon：和 App 图标同一颗星星 -->
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="#faf7f1" />
+  <circle cx="33" cy="27" r="17" fill="#b7c8d8" opacity="0.85" />
+  <circle cx="21" cy="41" r="11" fill="#b7c5b9" opacity="0.7" />
+  <path d="M42 15 Q43.3 22.7 51 24 Q43.3 25.3 42 33 Q40.7 25.3 33 24 Q40.7 22.7 42 15 Z" fill="#2b2f36" />
+  <circle cx="49" cy="36" r="2.6" fill="none" stroke="#2b2f36" stroke-width="1.6" />
+</svg>
